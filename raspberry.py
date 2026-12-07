@@ -1,4 +1,3 @@
-import subprocess
 import time
 import rich
 from rich.panel import Panel
