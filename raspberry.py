@@ -45,7 +45,7 @@ def evaluatewin():
             win_print()
         if move == 2:
             time.sleep(0.5)
-            lose_print
+            lose_print()
 
     if cpu_move == move:
         time.sleep(0.5)
